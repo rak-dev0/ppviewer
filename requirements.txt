@@ -1,0 +1,13 @@
+# Core viewer - everything you need to open and read .pptx files.
+# A fresh install pulls only these; the app runs cross-platform on them alone.
+python-pptx>=1.0      # parse .pptx: shapes, text, speaker notes
+Pillow>=10.0          # render slide images, scale for display
+pyttsx3>=2.90         # read notes aloud via the OS voice (SAPI / espeak / NSSpeech)
+pywin32>=306 ; sys_platform == "win32"   # Windows SAPI speech + PowerPoint export
+
+# --- Optional extras (install if you want them) ---------------------------
+# Sharper slides when LibreOffice is installed - rasterizes its PDF output:
+#   pip install PyMuPDF
+# Neural narrator voices (Windows) - pulls ~200MB of onnxruntime, downloads
+# models on first use:
+#   pip install piper-tts
