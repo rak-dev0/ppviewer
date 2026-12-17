@@ -1,6 +1,5 @@
-.claude/settings.local.json
-.claude/settings.local.*
-CLAUDE.local.md
-.claude/agents/
-.claude/skills/
-.claude/README.md
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
