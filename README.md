@@ -113,3 +113,7 @@ of waiting for the whole deck — and they're cached, so reopening a file is ins
 
 Python 3.9+. Core: `python-pptx`, `Pillow`, `pyttsx3` (plus `pywin32` on Windows).
 Optional: `PyMuPDF` for the LibreOffice backend, `piper-tts` for neural voices.
+
+## Credits
+
+Made by Layne Fester, with help from Claude (Anthropic's AI assistant).
